@@ -1,0 +1,1274 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <title>Jam Wong — 香港全端開發者</title>
+    <meta
+      name="description"
+      content="Jam Wong — 香港全端開發者。平日將生活小需要同個人興趣，砌成香港生活工具、卡牌資料庫、小物圖鑑同輕巧網頁 side projects。"
+    />
+    <link rel="canonical" href="https://jamwong.me/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Jam Wong" />
+    <meta property="og:locale" content="zh_HK" />
+    <meta property="og:url" content="https://jamwong.me/" />
+    <meta property="og:title" content="Jam Wong — 香港全端開發者" />
+    <meta
+      property="og:description"
+      content="香港全端開發者。平日將生活小需要同個人興趣，砌成香港生活工具、卡牌資料庫、小物圖鑑同輕巧網頁 side projects。"
+    />
+    <meta
+      property="og:image"
+      content="https://jw-assets.imgix.net/home-img/og-image-v2.png?w=1200&fm=png&auto=compress"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/png" />
+    <meta
+      property="og:image:alt"
+      content="Jam Wong (jamwong.me) — 香港全端開發者個人主頁：香港生活、卡牌圖鑑、自用工具"
+    />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Jam Wong — 香港全端開發者" />
+    <meta
+      name="twitter:description"
+      content="香港全端開發者。平日將生活小需要同個人興趣，砌成香港生活工具、卡牌資料庫、小物圖鑑同輕巧網頁 side projects。"
+    />
+    <meta
+      name="twitter:image"
+      content="https://jw-assets.imgix.net/home-img/og-image-v2.png?w=1200&fm=png&auto=compress"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="Jam Wong (jamwong.me) — 香港全端開發者個人主頁：香港生活、卡牌圖鑑、自用工具"
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans+HK:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css?v=46" />
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-12R77SKZKX"></script>
+    <script>
+      if (location.hostname === 'jamwong.me' || location.hostname.endsWith('.jamwong.me')) {
+        window.dataLayer = window.dataLayer || [];
+        function gtag() {
+          dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+        gtag('config', 'G-12R77SKZKX');
+      }
+    </script>
+  </head>
+  <body>
+    <div class="ambient-bg" aria-hidden="true">
+      <canvas id="bgClouds" class="ambient-canvas"></canvas>
+    </div>
+    <div class="page">
+      <header class="hero">
+        <div class="hero-top">
+          <div class="identity-wrap">
+            <span class="avatar" aria-hidden="true">JW</span>
+            <div class="identity">
+              <h1 class="name">Jam Wong</h1>
+              <p class="role">香港全端開發者</p>
+            </div>
+          </div>
+          <div class="hero-aside">
+            <button
+              type="button"
+              id="luckyBtn"
+              class="lucky-btn"
+              aria-describedby="luckyStatus"
+            >
+              <span class="lucky-seal" aria-hidden="true">籤</span>
+              <span class="lucky-label">隨緣逛逛</span>
+            </button>
+            <p id="luckyStatus" class="lucky-status">全 13 項・隨手抽</p>
+          </div>
+        </div>
+        <div class="about">
+          <p class="bio">
+            平日鍾意將生活入面嘅小需要同個人興趣，砌成順手、輕巧、打開即用嘅網頁工具。
+          </p>
+          <p class="bio bio--sub">
+            由實時交通、戲院座位、全港 Cafe 同出門天氣，到卡牌檢索、市價分析同日本小物收藏目錄，全部都係自己日常會用嘅 side projects——追求乾淨介面、少廢話、手機電腦都一樣順暢。
+          </p>
+          <div class="about-meta" aria-label="個人簡介重點">
+            <span class="meta-loc">Hong Kong &middot; Full-Stack</span>
+          </div>
+        </div>
+      </header>
+
+      <main class="main">
+        <section class="section section--hk" aria-labelledby="section-hk">
+          <div class="section-head">
+            <h2 id="section-hk" class="section-title">
+              <span class="section-seal" aria-hidden="true">壱</span>
+              <span>香港生活</span>
+              <span class="section-en" aria-hidden="true">HK LIFE</span>
+            </h2>
+            <span class="section-rule" aria-hidden="true"></span>
+            <span class="section-count" aria-label="4 個項目">04</span>
+          </div>
+          <ul class="project-grid">
+            <li>
+              <a
+                class="project-card"
+                href="https://transport.jamwong.me"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="card-top">
+                  <img class="project-icon" src="/icons/transport.svg" width="38" height="38" alt="" decoding="async" />
+                  <span class="project-title">香港實時到站</span>
+                </span>
+                <span class="project-desc">巴士、小巴、港鐵、輕鐵及渡輪即時到站預報</span>
+                <span class="card-foot">
+                  <span class="project-host">transport.jamwong.me</span>
+                  <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7" />
+                    <path d="M7 7h10v10" />
+                  </svg>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a
+                class="project-card"
+                href="https://movie.jamwong.me"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="card-top">
+                  <img class="project-icon" src="/icons/movie.svg" width="38" height="38" alt="" decoding="async" />
+                  <span class="project-title">香港戲院</span>
+                </span>
+                <span class="project-desc">全港戲院即時場次與座位表查詢</span>
+                <span class="card-foot">
+                  <span class="project-host">movie.jamwong.me</span>
+                  <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7" />
+                    <path d="M7 7h10v10" />
+                  </svg>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a
+                class="project-card"
+                href="https://cafe.jamwong.me"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="card-top">
+                  <img class="project-icon" src="/icons/cafe.svg" width="38" height="38" alt="" decoding="async" />
+                  <span class="project-title">香港 Cafe 帖</span>
+                </span>
+                <span class="project-desc">全港 500 間獨立 Cafe 實景圖鑑、營業狀態與地圖</span>
+                <span class="card-foot">
+                  <span class="project-host">cafe.jamwong.me</span>
+                  <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7" />
+                    <path d="M7 7h10v10" />
+                  </svg>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a
+                class="project-card"
+                href="https://weather.jamwong.me"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="card-top">
+                  <img class="project-icon" src="/icons/weather.svg?v=2" width="38" height="38" alt="" decoding="async" />
+                  <span class="project-title">香港天氣・出門決策</span>
+                </span>
+                <span class="project-desc">天文台實時分區天氣、帶遮／著衫建議與 9 日預報</span>
+                <span class="card-foot">
+                  <span class="project-host">weather.jamwong.me</span>
+                  <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7" />
+                    <path d="M7 7h10v10" />
+                  </svg>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="section section--catalog" aria-labelledby="section-catalog">
+          <div class="section-head">
+            <h2 id="section-catalog" class="section-title">
+              <span class="section-seal" aria-hidden="true">弐</span>
+              <span>卡牌・圖鑑</span>
+              <span class="section-en" aria-hidden="true">CARDS &amp; CATALOG</span>
+            </h2>
+            <span class="section-rule" aria-hidden="true"></span>
+            <span class="section-count" aria-label="5 個項目">05</span>
+          </div>
+          <ul class="project-grid">
+            <li>
+              <a
+                class="project-card"
+                href="https://opcg.jamwong.me"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="card-top">
+                  <img class="project-icon" src="/icons/opcg.svg" width="38" height="38" alt="" decoding="async" />
+                  <span class="project-title">OPCG 卡牌庫</span>
+                </span>
+                <span class="project-desc">One Piece Card Game 卡牌檢索與日本市價參考</span>
+                <span class="card-foot">
+                  <span class="project-host">opcg.jamwong.me</span>
+                  <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7" />
+                    <path d="M7 7h10v10" />
+                  </svg>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a
+                class="project-card"
+                href="https://gcg.jamwong.me"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="card-top">
+                  <img
+                    class="project-icon project-icon--contain"
+                    src="https://jw-assets.imgix.net/home-img/icons/gcg.png?w=96&auto=format,compress"
+                    width="38"
+                    height="38"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="project-title">GCG 環境分析</span>
+                </span>
+                <span class="project-desc">高達卡牌遊戲牌型排行榜與卡組數據</span>
+                <span class="card-foot">
+                  <span class="project-host">gcg.jamwong.me</span>
+                  <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7" />
+                    <path d="M7 7h10v10" />
+                  </svg>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a
+                class="project-card"
+                href="https://dqm4.jamwong.me"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="card-top">
+                  <img
+                    class="project-icon project-icon--contain"
+                    src="https://jw-assets.imgix.net/home-img/icons/dqm4.png?w=96&auto=format,compress"
+                    width="38"
+                    height="38"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="project-title">DQM4 配合圖鑑</span>
+                </span>
+                <span class="project-desc">勇者鬥惡龍怪物仙境 配合分支圖與技能進化樹</span>
+                <span class="card-foot">
+                  <span class="project-host">dqm4.jamwong.me</span>
+                  <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7" />
+                    <path d="M7 7h10v10" />
+                  </svg>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a
+                class="project-card"
+                href="https://otonano-zukan.netlify.app"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="card-top">
+                  <img class="project-icon" src="/icons/otonano.svg" width="38" height="38" alt="" loading="lazy" decoding="async" />
+                  <span class="project-title">大人の図鑑 カタログ</span>
+                </span>
+                <span class="project-desc">Kamio Japan 大人の図鑑貼紙收藏目錄</span>
+                <span class="card-foot">
+                  <span class="project-host">otonano-zukan.netlify.app</span>
+                  <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7" />
+                    <path d="M7 7h10v10" />
+                  </svg>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a
+                class="project-card"
+                href="https://concombre-zukan.netlify.app"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="card-top">
+                  <img
+                    class="project-icon"
+                    src="https://jw-assets.imgix.net/home-img/icons/concombre.png?w=96&auto=format,compress"
+                    width="38"
+                    height="38"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="project-title">concombre だるま図鑑</span>
+                </span>
+                <span class="project-desc">DECOLE concombre 達摩擺設收藏圖鑑</span>
+                <span class="card-foot">
+                  <span class="project-host">concombre-zukan.netlify.app</span>
+                  <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7" />
+                    <path d="M7 7h10v10" />
+                  </svg>
+                </span>
+              </a>
+            </li>
+            <li class="project-item--placeholder" aria-hidden="true">
+              <div class="project-placeholder">
+                <span class="placeholder-seal">續</span>
+                <p class="placeholder-title">未完待續</p>
+                <p class="placeholder-sub">下個收藏圖鑑・陸續砌緊</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <section class="section section--personal" aria-labelledby="section-personal">
+          <div class="section-head">
+            <h2 id="section-personal" class="section-title">
+              <span class="section-seal" aria-hidden="true">参</span>
+              <span>自用工具</span>
+              <span class="section-en" aria-hidden="true">PERSONAL</span>
+            </h2>
+            <span class="section-rule" aria-hidden="true"></span>
+            <span class="section-count" aria-label="4 個項目">04</span>
+          </div>
+          <ul class="project-grid">
+            <li>
+              <button
+                type="button"
+                class="project-card project-card--preview"
+                data-preview="cook-what"
+              >
+                <span class="card-top">
+                  <img class="project-icon" src="/icons/cook-what.svg" width="38" height="38" alt="" loading="lazy" decoding="async" />
+                  <span class="project-title">今晚煮乜好</span>
+                </span>
+                <span class="project-desc">1–2 人晚餐權重抽籤、雪櫃清貨牆與 AI 影相度食譜</span>
+                <span class="card-foot">
+                  <span class="project-tag">Private &middot; Preview</span>
+                  <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" />
+                    <circle cx="12" cy="12" r="3" />
+                  </svg>
+                </span>
+              </button>
+            </li>
+            <li>
+              <button
+                type="button"
+                class="project-card project-card--preview"
+                data-preview="trip"
+              >
+                <span class="card-top">
+                  <img class="project-icon" src="/icons/trip.svg" width="38" height="38" alt="" loading="lazy" decoding="async" />
+                  <span class="project-title">旅手帳（Trip Duo / Planner）</span>
+                </span>
+                <span class="project-desc">和風自由行 AI 行程副駕駛：截圖萬能匯入、路線地圖與跨裝置同步</span>
+                <span class="card-foot">
+                  <span class="project-tag">Private &middot; Preview</span>
+                  <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" />
+                    <circle cx="12" cy="12" r="3" />
+                  </svg>
+                </span>
+              </button>
+            </li>
+            <li>
+              <button
+                type="button"
+                class="project-card project-card--preview"
+                data-preview="ledger"
+              >
+                <span class="card-top">
+                  <img class="project-icon" src="/icons/ledger.svg" width="38" height="38" alt="" loading="lazy" decoding="async" />
+                  <span class="project-title">Ledger 記帳本</span>
+                </span>
+                <span class="project-desc">浮世繪風格記帳系統：多幣種現金、信用卡月結單與淨值追蹤</span>
+                <span class="card-foot">
+                  <span class="project-tag">Private &middot; Preview</span>
+                  <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" />
+                    <circle cx="12" cy="12" r="3" />
+                  </svg>
+                </span>
+              </button>
+            </li>
+            <li>
+              <button
+                type="button"
+                class="project-card project-card--preview"
+                data-preview="trend"
+              >
+                <span class="card-top">
+                  <img class="project-icon" src="/icons/trend.svg" width="38" height="38" alt="" loading="lazy" decoding="async" />
+                  <span class="project-title">順勢 CatchTrend</span>
+                </span>
+                <span class="project-desc">港美股訊號、多派別選股、Walk-Forward 回測與提醒</span>
+                <span class="card-foot">
+                  <span class="project-tag">Private &middot; Preview</span>
+                  <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" />
+                    <circle cx="12" cy="12" r="3" />
+                  </svg>
+                </span>
+              </button>
+            </li>
+          </ul>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span class="footer-seal" aria-hidden="true"></span>
+        <span>&copy; Jam Wong</span>
+        <span class="sep" aria-hidden="true">/</span>
+        <span>Hong Kong</span>
+      </footer>
+    </div>
+
+    <div id="previewModal" class="modal" hidden aria-hidden="true">
+      <div class="modal-backdrop" data-modal-close></div>
+      <div
+        class="modal-panel"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalTitle"
+        tabindex="-1"
+      >
+        <div class="modal-head">
+          <div class="modal-heading">
+            <h3 id="modalTitle" class="modal-title"></h3>
+            <p id="modalSub" class="modal-sub"></p>
+          </div>
+          <button type="button" class="modal-close" data-modal-close aria-label="關閉預覽">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="modal-body">
+          <div id="modalTabs" class="modal-tabs" role="tablist" hidden></div>
+          <figure class="modal-figure">
+            <img id="modalImg" class="modal-img" src="" alt="" decoding="async" />
+            <figcaption id="modalCaption" class="modal-caption"></figcaption>
+          </figure>
+          <ul id="modalHighlights" class="modal-highlights"></ul>
+        </div>
+
+        <div class="modal-foot">
+          <ul id="modalStack" class="modal-stack" aria-label="技術棧"></ul>
+          <span class="modal-note">示範資料截圖</span>
+        </div>
+      </div>
+    </div>
+
+    <div id="luckyToast" class="lucky-toast" hidden role="status" aria-live="polite">
+      <div class="lucky-toast-card">
+        <div class="lucky-toast-info">
+          <img id="luckyToastIcon" class="lucky-toast-icon" src="" width="28" height="28" alt="" decoding="async" />
+          <div class="lucky-toast-text">
+            <p id="luckyToastEyebrow" class="lucky-toast-eyebrow"></p>
+            <p id="luckyToastTitle" class="lucky-toast-title"></p>
+          </div>
+        </div>
+        <div class="lucky-toast-actions">
+          <a
+            id="luckyToastGo"
+            class="lucky-toast-go"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>前往</span>
+            <svg class="lucky-toast-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7" />
+              <path d="M7 7h10v10" />
+            </svg>
+          </a>
+          <button type="button" id="luckyToastReroll" class="lucky-toast-reroll">再抽</button>
+          <button type="button" id="luckyToastClose" class="lucky-toast-close" aria-label="關閉提示">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <script>
+      (() => {
+        const cv = document.getElementById('bgClouds');
+        if (!cv) return;
+
+        const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const speedScale = reducedMotion ? 0.3 : 0.38;
+        const gl = cv.getContext('webgl', {
+          alpha: false,
+          antialias: false,
+          depth: false,
+          stencil: false,
+          preserveDrawingBuffer: false,
+        });
+
+        const initFallback2D = () => {
+          const ctx = cv.getContext('2d');
+          if (!ctx) return;
+
+          const puffs = [
+            { x: 0.72, y: 0.18, rx: 0.28, ry: 0.13, speed: 0.022, a: 0.72 },
+            { x: 0.86, y: 0.42, rx: 0.34, ry: 0.16, speed: 0.028, a: 0.8 },
+            { x: 0.24, y: 0.78, rx: 0.32, ry: 0.14, speed: 0.025, a: 0.68 },
+            { x: 0.62, y: 0.88, rx: 0.38, ry: 0.18, speed: 0.032, a: 0.85 },
+            { x: 0.35, y: 0.14, rx: 0.24, ry: 0.1, speed: 0.018, a: 0.52 },
+          ];
+
+          let w = 0;
+          let h = 0;
+          let lastMs = 0;
+
+          const resize = () => {
+            const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+            const rect = cv.getBoundingClientRect();
+            w = rect.width || window.innerWidth;
+            h = rect.height || window.innerHeight;
+            cv.width = Math.max(1, Math.round(w * dpr));
+            cv.height = Math.max(1, Math.round(h * dpr));
+            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+          };
+
+          const render = (sec) => {
+            const sky = ctx.createLinearGradient(0, 0, w * 0.2, h);
+            sky.addColorStop(0, '#a6d0f6');
+            sky.addColorStop(0.5, '#cce5fb');
+            sky.addColorStop(1, '#e6f3fe');
+            ctx.fillStyle = sky;
+            ctx.fillRect(0, 0, w, h);
+
+            for (let i = 0; i < puffs.length; i++) {
+              const p = puffs[i];
+              const span = 1.6;
+              const sway = Math.sin(sec * (0.35 + i * 0.06) + i * 1.4) * 0.06;
+              const cx = (((p.x + sec * p.speed + sway + span) % span) - 0.3) * w;
+              const cy = (p.y + Math.cos(sec * 0.25 + i) * 0.012) * h;
+              const r = Math.max(w * p.rx, h * p.ry);
+              const g = ctx.createRadialGradient(cx, cy - r * 0.12, r * 0.08, cx, cy, r);
+              g.addColorStop(0, `rgba(255, 255, 255, ${p.a})`);
+              g.addColorStop(0.55, `rgba(244, 249, 255, ${p.a * 0.55})`);
+              g.addColorStop(1, 'rgba(230, 242, 254, 0)');
+              ctx.fillStyle = g;
+              ctx.beginPath();
+              ctx.arc(cx, cy, r, 0, Math.PI * 2);
+              ctx.fill();
+            }
+          };
+
+          resize();
+          render(0);
+          window.addEventListener('resize', resize, { passive: true });
+        if (window.visualViewport) {
+          window.visualViewport.addEventListener('resize', resize, { passive: true });
+        }
+
+          let startMs = null;
+          const tick = (ms) => {
+            if (startMs === null) startMs = ms;
+            if (!document.hidden && ms - lastMs >= 33) {
+              lastMs = ms;
+              render((ms - startMs) * 0.001 * speedScale);
+            }
+            requestAnimationFrame(tick);
+          };
+          requestAnimationFrame(tick);
+        };
+
+        if (!gl) {
+          initFallback2D();
+          return;
+        }
+
+        const vsSrc = `
+          attribute vec2 a_pos;
+          void main() {
+            gl_Position = vec4(a_pos, 0.0, 1.0);
+          }
+        `;
+
+        const fsSrc = `
+          #ifdef GL_FRAGMENT_PRECISION_HIGH
+            precision highp float;
+          #else
+            precision mediump float;
+          #endif
+          uniform vec2 u_res;
+          uniform float u_time;
+
+          float hash(vec2 p) {
+            vec3 p3 = fract(vec3(p.xyx) * 0.1031);
+            p3 += dot(p3, p3.yzx + 33.33);
+            return fract((p3.x + p3.y) * p3.z);
+          }
+
+          float noise(vec2 p) {
+            vec2 i = floor(p);
+            vec2 f = fract(p);
+            vec2 u = f * f * (3.0 - 2.0 * f);
+            float a = hash(i);
+            float b = hash(i + vec2(1.0, 0.0));
+            float c = hash(i + vec2(0.0, 1.0));
+            float d = hash(i + vec2(1.0, 1.0));
+            return mix(mix(a, b, u.x), mix(c, d, u.x), u.y);
+          }
+
+          float fbm(vec2 p) {
+            float v = 0.0;
+            float a = 0.5;
+            mat2 rot = mat2(0.80, -0.60, 0.60, 0.80);
+            for (int i = 0; i < 5; i++) {
+              v += a * noise(p);
+              p = rot * p * 2.03 + vec2(1.7, 9.2);
+              a *= 0.49;
+            }
+            return v;
+          }
+
+          float cloudField(vec2 p, float t) {
+            // Calm organic billowing with gentle horizontal breeze sway
+            vec2 q = vec2(
+              fbm(p * 0.86 + vec2(sin(t * 0.34) * 0.34 + t * 0.09, t * 0.08)),
+              fbm(p * 0.86 + vec2(cos(t * 0.28) * 0.28 - t * 0.07 + 4.2, t * 0.11 + 1.8))
+            );
+            return fbm(p + q * 1.12);
+          }
+
+          void main() {
+            vec2 uv = gl_FragCoord.xy / u_res;
+            float aspect = u_res.x / max(u_res.y, 1.0);
+            float isPortrait = 1.0 - smoothstep(0.65, 1.05, aspect);
+            float portraitScale = mix(1.0, 1.9, isPortrait);
+            vec2 p = vec2((uv.x - 0.5) * aspect, uv.y - 0.5) * portraitScale;
+
+            // Crisp sunlit daytime sky gradient with unified #9BC9F4 zenith/edge for seamless iOS bars
+            vec3 skyEdge = vec3(0.608, 0.788, 0.957);
+            vec3 skyTop = vec3(0.56, 0.765, 0.955);
+            vec3 skyMid = vec3(0.74, 0.88, 0.985);
+            vec3 skyBot = vec3(0.84, 0.93, 0.992);
+            float h = clamp(uv.y, 0.0, 1.0);
+            vec3 sky = mix(skyBot, skyMid, smoothstep(0.0, 0.45, h));
+            sky = mix(sky, skyTop, smoothstep(0.45, 1.0, h));
+
+            // Keep distinct blue-sky openings between drifting cloud puffs so motion pops clearly
+            float openSky = smoothstep(0.18, 0.92, length((uv - vec2(0.18, 0.84)) * vec2(1.0, 1.15)));
+            float desktopComp =
+              mix(0.09, -0.06, smoothstep(0.05, 0.92, h)) +
+              mix(-0.05, 0.09, smoothstep(0.22, 0.95, uv.x)) * 0.72 +
+              (openSky - 0.5) * 0.08;
+            float mobileComp = mix(0.08, 0.01, smoothstep(0.0, 1.0, h));
+            float composition = mix(desktopComp, mobileComp, isPortrait);
+
+            float t = u_time;
+
+            // Calm layered left-right sway + gentle breeze drift
+            float farSwayX = sin(t * 0.28 + 1.8) * 0.36 + sin(t * 0.14) * 0.14;
+            float farSwayY = cos(t * 0.22 + 0.5) * 0.06;
+            float mainSwayX = sin(t * 0.38) * 0.56 + sin(t * 0.19 + 2.1) * 0.18;
+            float mainSwayY = cos(t * 0.30 + 1.1) * 0.09;
+            float nearSwayX = sin(t * 0.48 + 0.7) * 0.74 + sin(t * 0.24 + 3.0) * 0.22;
+            float nearSwayY = cos(t * 0.38 + 2.0) * 0.11;
+
+            // Layer 1: distant high-altitude veil (slow parallax sway)
+            vec2 farP = p * 1.75 + vec2(-t * 0.08 + farSwayX, 0.35 + farSwayY);
+            float farNoise = fbm(farP + vec2(0.0, fbm(farP * 0.75 + t * 0.09) * 0.65));
+            float farCloud = smoothstep(0.48, 0.76, farNoise + composition * 0.45) * 0.44;
+
+            // Layer 2: main sunlit cumulus puffs (gentle left-right sway + billowing)
+            vec2 mainP = p * 2.75 + vec2(-t * 0.16 + mainSwayX, -0.12 + mainSwayY);
+            float c0 = cloudField(mainP, t);
+            float density = smoothstep(0.48, 0.68, c0 + composition);
+
+            // Soft directional sunlight from top-left for crisp volumetric crests
+            float cLight = cloudField(mainP + vec2(-0.09, 0.11), t);
+            float shade = clamp((c0 - cLight) * 3.1 + 0.58, 0.0, 1.0);
+
+            vec3 cloudLit = vec3(1.00, 1.00, 1.00);
+            vec3 cloudShadow = vec3(0.75, 0.86, 0.97);
+            vec3 mainColor = mix(cloudShadow, cloudLit, smoothstep(0.14, 0.84, shade));
+
+            // Layer 3: light foreground cloud wisps (soft parallax depth)
+            vec2 nearP = p * 3.2 + vec2(-t * 0.24 + nearSwayX, 0.25 + nearSwayY);
+            float nearNoise = fbm(nearP + vec2(sin(t * 0.42) * 0.16, cos(t * 0.32) * 0.09));
+            float nearCloud = smoothstep(0.57, 0.78, nearNoise + composition * 0.35) * 0.36;
+
+            vec3 col = mix(sky, vec3(0.96, 0.99, 1.00), farCloud);
+            col = mix(col, mainColor, density * 0.95);
+            col = mix(col, vec3(1.00, 1.00, 1.00), nearCloud);
+
+            // Softly feather both top & bottom edges into unified html root sky (#9BC9F4)
+            // so iOS Safari top & bottom Liquid Glass bars blend seamlessly at every scroll position
+            col = mix(skyEdge, col, smoothstep(0.0, 0.18, h));
+            col = mix(skyEdge, col, smoothstep(1.0, 0.90, h));
+
+            gl_FragColor = vec4(col, 1.0);
+          }
+        `;
+
+        const compile = (type, src) => {
+          const sh = gl.createShader(type);
+          if (!sh) return null;
+          gl.shaderSource(sh, src);
+          gl.compileShader(sh);
+          if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) {
+            gl.deleteShader(sh);
+            return null;
+          }
+          return sh;
+        };
+
+        const vs = compile(gl.VERTEX_SHADER, vsSrc);
+        const fs = compile(gl.FRAGMENT_SHADER, fsSrc);
+        if (!vs || !fs) {
+          initFallback2D();
+          return;
+        }
+
+        const prog = gl.createProgram();
+        if (!prog) {
+          initFallback2D();
+          return;
+        }
+        gl.attachShader(prog, vs);
+        gl.attachShader(prog, fs);
+        gl.linkProgram(prog);
+        if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) {
+          initFallback2D();
+          return;
+        }
+
+        gl.useProgram(prog);
+        const buf = gl.createBuffer();
+        gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+        gl.bufferData(
+          gl.ARRAY_BUFFER,
+          new Float32Array([-1, -1, 1, -1, -1, 1, -1, 1, 1, -1, 1, 1]),
+          gl.STATIC_DRAW,
+        );
+        const posLoc = gl.getAttribLocation(prog, 'a_pos');
+        gl.enableVertexAttribArray(posLoc);
+        gl.vertexAttribPointer(posLoc, 2, gl.FLOAT, false, 0, 0);
+
+        const resLoc = gl.getUniformLocation(prog, 'u_res');
+        const timeLoc = gl.getUniformLocation(prog, 'u_time');
+
+        let startMs = null;
+        let lastFrameMs = 0;
+        const startOffset = 18.0;
+
+        const resize = () => {
+          // Fixed viewport-sized canvas keeps scroll silky smooth on desktop & mobile
+          const scale = Math.min(window.devicePixelRatio || 1, 1.0) * 0.55;
+          const rect = cv.getBoundingClientRect();
+          const viewW = rect.width || window.innerWidth;
+          const viewH = rect.height || window.innerHeight;
+          cv.width = Math.max(2, Math.round(viewW * scale));
+          cv.height = Math.max(2, Math.round(viewH * scale));
+          gl.viewport(0, 0, cv.width, cv.height);
+        };
+
+        const render = (sec) => {
+          gl.uniform2f(resLoc, cv.width, cv.height);
+          gl.uniform1f(timeLoc, sec + startOffset);
+          gl.drawArrays(gl.TRIANGLES, 0, 6);
+        };
+
+        resize();
+        render(0);
+
+        window.addEventListener('resize', resize, { passive: true });
+        if (window.visualViewport) {
+          window.visualViewport.addEventListener('resize', resize, { passive: true });
+        }
+
+        const draw = (ms) => {
+          if (startMs === null) startMs = ms;
+          // ~30fps is indistinguishable for slow drifting clouds while keeping scroll effortless
+          if (!document.hidden && ms - lastFrameMs >= 32) {
+            lastFrameMs = ms;
+            render((ms - startMs) * 0.001 * speedScale);
+          }
+          requestAnimationFrame(draw);
+        };
+        requestAnimationFrame(draw);
+      })();
+
+      (() => {
+        const IMGIX = 'https://jw-assets.imgix.net/home-img/';
+        const PREVIEWS = {
+          'cook-what': {
+            title: '今晚煮乜好',
+            sub: 'Cook What · Private AI PWA',
+            stack: ['Vue 3', 'TS', 'Vertex AI', 'Pusher', 'MCP'],
+            views: [
+              {
+                label: '今晚抽',
+                file: 'demo-cook-what.png',
+                alt: '今晚煮乜好示範介面：單品快煮抽籤與食譜預覽',
+                caption: '單品快煮／一餸一菜／兩餸一湯權重抽籤，結合雪櫃優先清貨與食譜步驟卡。',
+              },
+            ],
+            highlights: [
+              '零思考權重抽籤：優先消耗雪櫃「優先清貨」食材，自動避開 5 日內煮過嘅重複菜式',
+              'Vertex AI 視覺辨識：影一張雪櫃相自動盤點入庫，或者直接度出 2 道 1–2 人晚餐食譜',
+              '支援貼上網頁／YouTube 連結自動整理食譜、Pusher 跨裝置即時同步與 MCP 工具接入',
+            ],
+          },
+          trip: {
+            title: '旅手帳（Trip Duo / Planner）',
+            sub: 'Travel Techo · Private AI PWA',
+            stack: ['Vue 3', 'TS', 'Vertex AI', 'Google Maps', 'Pusher', 'MCP'],
+            views: [
+              {
+                label: 'Trip Duo（情侶版）',
+                file: 'demo-trip-duo.png',
+                alt: 'Trip Duo 情侶版東京 4 日 3 夜示範行程時間軸介面',
+                caption: '江戸紫和風旅手帳：雙人行程時間軸、交通路線與車費預算、大字憑證卡與極簡模式。',
+              },
+              {
+                label: 'Trip Planner（獨遊／多人版）',
+                file: 'demo-trip-planner.png',
+                alt: 'Trip Planner 獨遊與多人版東京 4 日 3 夜首頁總覽介面',
+                caption: '熨斗目花藍系首頁總覽：整合全部航班與住宿、出發前急辦雷達，支援 1–8 人同行分工。',
+              },
+            ],
+            highlights: [
+              'AI 萬能匯入：機票／酒店／訂位截圖、IG 貼文或網頁連結一鍵拆成行程、機酒、手信同攻略',
+              '街頭現場模式：內建互動路線地圖、1-tap Google Maps 導航、+15/+30 分鐘順延與 AI 落雨救場',
+              '離線優先＋Pusher 跨裝置即時同步，並提供 16 個 MCP 工具由 AI 助手直接編輯行程',
+            ],
+          },
+          ledger: {
+            title: 'Ledger 記帳本',
+            sub: 'Personal Ledger · Private Web App',
+            stack: ['Laravel 13', 'Inertia 3', 'Vue 3', 'Quasar 2', 'MySQL'],
+            views: [
+              {
+                label: '資產總覽',
+                file: 'demo-ledger-v4.png',
+                alt: 'Ledger 記帳本浮世繪風格資產總覽示範介面',
+                caption: '葛飾北齋《神奈川沖浪裏》木版畫風格總覽：淨值走勢、現金帳戶、證券戶口、信用卡月結單與未來收支預測。',
+              },
+            ],
+            highlights: [
+              '統一管理多幣種現金帳戶、信用卡結單與證券持倉，以高精度十進制運算避免浮點誤差',
+              '信用卡月結單鎖定與一鍵找數對帳、定期收支排程與未來多月現金流預測',
+              '無密碼手機裝置授權登入，手機自動切換精簡資產視圖方便隨時記帳',
+            ],
+          },
+          trend: {
+            title: '順勢 CatchTrend',
+            sub: 'CatchTrend · Private Trading Desk',
+            stack: ['FastAPI', 'Vue 3', 'Lightweight Charts'],
+            views: [
+              {
+                label: '個股圖表',
+                file: 'demo-trend-v2.png',
+                alt: '順勢 CatchTrend 個股 K 線圖表與多策略技術訊號示範介面',
+                caption: '港美股多策略圖表工作台：五大派別均線與訊號標記、籌碼分布、實盤異動與五維入場評分。',
+              },
+            ],
+            highlights: [
+              '涵蓋 5 大策略視角與 16 個選股範本（VCP、動能、抵扣、高息收息及機構 13F 聰明錢追蹤）',
+              '內置無後見之明（Walk-Forward）歷史回測、ATR 追蹤止盈與獨立前瞻模擬盤',
+              '分市場收市自動排程掃描，支援 Discord／Telegram 雙向 Bot 即時查股與推送訊號',
+            ],
+          },
+        };
+
+        const modal = document.getElementById('previewModal');
+        if (!modal) return;
+        const panel = modal.querySelector('.modal-panel');
+        const titleEl = document.getElementById('modalTitle');
+        const subEl = document.getElementById('modalSub');
+        const tabsEl = document.getElementById('modalTabs');
+        const imgEl = document.getElementById('modalImg');
+        const captionEl = document.getElementById('modalCaption');
+        const highlightsEl = document.getElementById('modalHighlights');
+        const stackEl = document.getElementById('modalStack');
+
+        let activeItem = null;
+        let lastTrigger = null;
+        let openedByKeyboard = false;
+
+        const selectView = (viewIndex) => {
+          if (!activeItem) return;
+          const view = activeItem.views[viewIndex] || activeItem.views[0];
+          const vq = view.v ? `&v=${view.v}` : '';
+          imgEl.src = `${IMGIX}${view.file}?w=960&auto=format,compress${vq}`;
+          imgEl.srcset = `${IMGIX}${view.file}?w=960&auto=format,compress${vq} 1x, ${IMGIX}${view.file}?w=1440&auto=format,compress${vq} 2x`;
+          imgEl.alt = view.alt;
+          captionEl.textContent = view.caption;
+
+          const tabButtons = tabsEl.querySelectorAll('[role="tab"]');
+          tabButtons.forEach((btn, idx) => {
+            btn.setAttribute('aria-selected', idx === viewIndex ? 'true' : 'false');
+          });
+        };
+
+        const openModal = (key, trigger, viaKeyboard) => {
+          const item = PREVIEWS[key];
+          if (!item) return;
+          activeItem = item;
+          lastTrigger = trigger;
+          openedByKeyboard = viaKeyboard;
+
+          titleEl.textContent = item.title;
+          subEl.textContent = item.sub;
+
+          stackEl.innerHTML = '';
+          for (const tech of item.stack) {
+            const li = document.createElement('li');
+            li.textContent = tech;
+            stackEl.appendChild(li);
+          }
+
+          highlightsEl.innerHTML = '';
+          for (const text of item.highlights) {
+            const li = document.createElement('li');
+            li.textContent = text;
+            highlightsEl.appendChild(li);
+          }
+
+          tabsEl.innerHTML = '';
+          if (item.views.length > 1) {
+            tabsEl.hidden = false;
+            item.views.forEach((v, idx) => {
+              const btn = document.createElement('button');
+              btn.type = 'button';
+              btn.className = 'modal-tab';
+              btn.setAttribute('role', 'tab');
+              btn.setAttribute('aria-selected', idx === 0 ? 'true' : 'false');
+              btn.textContent = v.label;
+              btn.addEventListener('click', () => selectView(idx));
+              tabsEl.appendChild(btn);
+            });
+          } else {
+            tabsEl.hidden = true;
+          }
+
+          selectView(0);
+
+          const scrollbarW = window.innerWidth - document.documentElement.clientWidth;
+          if (scrollbarW > 0) document.body.style.paddingRight = `${scrollbarW}px`;
+          document.body.style.overflow = 'hidden';
+
+          modal.hidden = false;
+          modal.setAttribute('aria-hidden', 'false');
+          requestAnimationFrame(() => {
+            modal.classList.add('is-open');
+            panel.focus({ preventScroll: true });
+          });
+        };
+
+        const closeModal = () => {
+          if (modal.hidden) return;
+          modal.classList.remove('is-open');
+          modal.setAttribute('aria-hidden', 'true');
+          modal.hidden = true;
+          document.body.style.overflow = '';
+          document.body.style.paddingRight = '';
+          if (lastTrigger && openedByKeyboard) {
+            lastTrigger.focus({ preventScroll: true });
+          } else if (document.activeElement instanceof HTMLElement) {
+            document.activeElement.blur();
+          }
+          activeItem = null;
+          lastTrigger = null;
+        };
+
+        document.querySelectorAll('[data-preview]').forEach((btn) => {
+          btn.addEventListener('click', (ev) => {
+            openModal(btn.dataset.preview, btn, ev.detail === 0);
+          });
+        });
+
+        modal.querySelectorAll('[data-modal-close]').forEach((el) => {
+          el.addEventListener('click', closeModal);
+        });
+
+        window.addEventListener('keydown', (ev) => {
+          if (ev.key === 'Escape' && !modal.hidden) {
+            ev.preventDefault();
+            closeModal();
+          }
+        });
+
+        // Random project roulette ("隨緣逛逛")
+        const luckyBtn = document.getElementById('luckyBtn');
+        const luckyStatus = document.getElementById('luckyStatus');
+        const luckyToast = document.getElementById('luckyToast');
+        const luckyToastIcon = document.getElementById('luckyToastIcon');
+        const luckyToastEyebrow = document.getElementById('luckyToastEyebrow');
+        const luckyToastTitle = document.getElementById('luckyToastTitle');
+        const luckyToastGo = document.getElementById('luckyToastGo');
+        const luckyToastReroll = document.getElementById('luckyToastReroll');
+        const luckyToastClose = document.getElementById('luckyToastClose');
+
+        const rows = Array.from(document.querySelectorAll('.project-card')).map((el) => {
+          const titleNode = el.querySelector('.project-title');
+          const iconNode = el.querySelector('.project-icon');
+          return {
+            el,
+            title: titleNode ? titleNode.textContent.trim() : '',
+            iconSrc: iconNode ? iconNode.getAttribute('src') || '' : '',
+            iconContain: iconNode ? iconNode.classList.contains('project-icon--contain') : false,
+            href: el.tagName === 'A' ? el.getAttribute('href') : null,
+            preview: el.dataset.preview || null,
+          };
+        });
+
+        if (luckyBtn && luckyStatus && rows.length > 0) {
+          const defaultStatusText = `全 ${rows.length} 項・隨手抽`;
+          luckyStatus.textContent = defaultStatusText;
+
+          const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+          let bag = [];
+          let lastPickedIdx = -1;
+          let isRolling = false;
+          let activeRowEl = null;
+          let winnerClearTimer = null;
+          let toastHideTimer = null;
+          let actionTimer = null;
+
+          const refillBag = () => {
+            bag = rows.map((_, i) => i);
+            for (let i = bag.length - 1; i > 0; i -= 1) {
+              const j = Math.floor(Math.random() * (i + 1));
+              [bag[i], bag[j]] = [bag[j], bag[i]];
+            }
+            if (bag.length > 1 && bag[bag.length - 1] === lastPickedIdx) {
+              const swapIdx = Math.floor(Math.random() * (bag.length - 1));
+              [bag[bag.length - 1], bag[swapIdx]] = [bag[swapIdx], bag[bag.length - 1]];
+            }
+          };
+
+          const drawNextIndex = () => {
+            if (bag.length === 0) refillBag();
+            const idx = bag.pop();
+            lastPickedIdx = idx;
+            return idx;
+          };
+
+          const clearRowHighlights = () => {
+            if (actionTimer) {
+              clearTimeout(actionTimer);
+              actionTimer = null;
+            }
+            if (winnerClearTimer) {
+              clearTimeout(winnerClearTimer);
+              winnerClearTimer = null;
+            }
+            if (activeRowEl) {
+              activeRowEl.classList.remove('is-roulette-hit', 'is-roulette-winner');
+              activeRowEl = null;
+            }
+          };
+
+          const hideToast = () => {
+            if (toastHideTimer) {
+              clearTimeout(toastHideTimer);
+              toastHideTimer = null;
+            }
+            if (!luckyToast || luckyToast.hidden) return;
+            luckyToast.classList.remove('is-visible');
+            luckyToast.hidden = true;
+          };
+
+          const showToast = (item, openedExternally) => {
+            if (!luckyToast) return;
+            if (toastHideTimer) clearTimeout(toastHideTimer);
+            luckyToastIcon.src = item.iconSrc;
+            luckyToastIcon.classList.toggle('lucky-toast-icon--contain', item.iconContain);
+            luckyToastEyebrow.textContent = openedExternally ? '已於新分頁開啟' : '已抽中・點按前往';
+            luckyToastTitle.textContent = item.title;
+            luckyToastGo.href = item.href || '#';
+
+            luckyToast.hidden = false;
+            requestAnimationFrame(() => {
+              luckyToast.classList.add('is-visible');
+            });
+
+            toastHideTimer = setTimeout(hideToast, 8000);
+          };
+
+          const highlightRow = (rowEl, isWinner) => {
+            if (activeRowEl && activeRowEl !== rowEl) {
+              activeRowEl.classList.remove('is-roulette-hit', 'is-roulette-winner');
+            }
+            activeRowEl = rowEl;
+            rowEl.classList.toggle('is-roulette-hit', !isWinner);
+            rowEl.classList.toggle('is-roulette-winner', isWinner);
+          };
+
+          const settlePick = (winner, viaKeyboard) => {
+            highlightRow(winner.el, true);
+            luckyStatus.textContent = `抽中・${winner.title}`;
+            luckyStatus.classList.remove('is-rolling');
+            luckyStatus.classList.add('is-picked');
+            luckyBtn.classList.remove('is-rolling');
+            luckyBtn.removeAttribute('aria-busy');
+            isRolling = false;
+
+            if (typeof window.gtag === 'function') {
+              window.gtag('event', 'random_project_pick', {
+                project_title: winner.title,
+                project_type: winner.preview ? 'preview' : 'external',
+              });
+            }
+
+            winner.el.scrollIntoView({
+              behavior: prefersReducedMotion.matches ? 'auto' : 'smooth',
+              block: 'nearest',
+            });
+
+            winnerClearTimer = setTimeout(() => {
+              if (activeRowEl === winner.el) {
+                winner.el.classList.remove('is-roulette-winner');
+                activeRowEl = null;
+              }
+            }, 4200);
+
+            if (winner.preview) {
+              actionTimer = setTimeout(() => {
+                actionTimer = null;
+                openModal(winner.preview, luckyBtn, viaKeyboard);
+              }, prefersReducedMotion.matches ? 80 : 340);
+            } else if (winner.href) {
+              actionTimer = setTimeout(() => {
+                actionTimer = null;
+                const win = window.open(winner.href, '_blank');
+                if (win) {
+                  try {
+                    win.opener = null;
+                  } catch {
+                    // ignore cross-origin opener restriction
+                  }
+                }
+                showToast(winner, Boolean(win));
+              }, prefersReducedMotion.matches ? 80 : 300);
+            }
+          };
+
+          const startRoulette = (viaKeyboard) => {
+            if (isRolling) return;
+            isRolling = true;
+            hideToast();
+            clearRowHighlights();
+
+            const winnerIdx = drawNextIndex();
+            const winner = rows[winnerIdx];
+
+            luckyBtn.classList.add('is-rolling');
+            luckyBtn.setAttribute('aria-busy', 'true');
+            luckyStatus.classList.remove('is-picked');
+            luckyStatus.classList.add('is-rolling');
+
+            if (prefersReducedMotion.matches) {
+              settlePick(winner, viaKeyboard);
+              return;
+            }
+
+            // Build 9 decelerating intermediate hops (~820ms total) before landing on winner
+            const delays = [45, 50, 58, 68, 80, 95, 115, 140, 175];
+            const hops = [];
+            let prevHop = -1;
+            for (let i = 0; i < delays.length; i += 1) {
+              let candidate = Math.floor(Math.random() * rows.length);
+              while (
+                rows.length > 2 &&
+                (candidate === prevHop || (i === delays.length - 1 && candidate === winnerIdx))
+              ) {
+                candidate = (candidate + 1) % rows.length;
+              }
+              hops.push(candidate);
+              prevHop = candidate;
+            }
+
+            let step = 0;
+            const runStep = () => {
+              if (step < hops.length) {
+                const item = rows[hops[step]];
+                highlightRow(item.el, false);
+                luckyStatus.textContent = item.title;
+                const wait = delays[step];
+                step += 1;
+                setTimeout(runStep, wait);
+              } else {
+                settlePick(winner, viaKeyboard);
+              }
+            };
+            runStep();
+          };
+
+          luckyBtn.addEventListener('click', (ev) => {
+            const viaKeyboard = ev.detail === 0;
+            if (!viaKeyboard) luckyBtn.blur();
+            startRoulette(viaKeyboard);
+          });
+
+          if (luckyToastReroll) {
+            luckyToastReroll.addEventListener('click', (ev) => {
+              const viaKeyboard = ev.detail === 0;
+              if (!viaKeyboard) luckyToastReroll.blur();
+              startRoulette(viaKeyboard);
+            });
+          }
+
+          if (luckyToastClose) {
+            luckyToastClose.addEventListener('click', hideToast);
+          }
+
+          window.addEventListener('keydown', (ev) => {
+            if (ev.key === 'Escape' && luckyToast && !luckyToast.hidden && modal.hidden) {
+              hideToast();
+            }
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="td-bg" x1="12" y1="6" x2="118" y2="122" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9A7CC9" />
+      <stop offset="52%" stop-color="#7B5EA8" />
+      <stop offset="100%" stop-color="#5B4084" />
+    </linearGradient>
+    <radialGradient id="td-glow" cx="26%" cy="20%" r="68%">
+      <stop offset="0%" stop-color="#CEB4F4" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#7B5EA8" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="td-pin" x1="48" y1="24" x2="96" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#F3ECE3" />
+    </linearGradient>
+    <linearGradient id="td-heart" x1="60" y1="40" x2="84" y2="66" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EE7B48" />
+      <stop offset="100%" stop-color="#CE5323" />
+    </linearGradient>
+    <linearGradient id="td-plane" x1="22" y1="28" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF6FF" />
+      <stop offset="100%" stop-color="#D9C8F0" />
+    </linearGradient>
+    <filter id="td-shadow" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3.5" flood-color="#281542" flood-opacity="0.3" />
+    </filter>
+  </defs>
+
+  <!-- Edo-Murasaki base -->
+  <rect width="128" height="128" rx="28" fill="url(#td-bg)" />
+  <rect width="128" height="128" rx="28" fill="url(#td-glow)" />
+
+  <!-- Subtle compass circle -->
+  <circle cx="64" cy="64" r="50" stroke="#FCFBF8" stroke-opacity="0.08" stroke-width="1.5" />
+
+  <!-- Graceful curved journey route from bottom-left origin to pin tip -->
+  <path
+    d="M31 92 C 31 74, 48 73, 55 86 C 60 95, 68 98, 74 96"
+    stroke="#E7DBF7"
+    stroke-opacity="0.6"
+    stroke-width="3.2"
+    stroke-linecap="round"
+    stroke-dasharray="1 7"
+  />
+  <!-- Origin waypoint double-ring -->
+  <circle cx="31" cy="93" r="8.5" fill="#E7DBF7" fill-opacity="0.22" />
+  <circle cx="31" cy="93" r="4.5" fill="#F5C046" />
+
+  <!-- Soft shadow oval under destination pin -->
+  <ellipse cx="74" cy="98.5" rx="14" ry="3.5" fill="#2A1645" fill-opacity="0.32" />
+
+  <!-- Hero Upright Destination Map Pin (Shironeri warm cream) -->
+  <g filter="url(#td-shadow)">
+    <path
+      d="M74 25C58.54 25 46 37.54 46 53C46 72.4 69.2 91.8 72.5 94.5C73.38 95.22 74.62 95.22 75.5 94.5C78.8 91.8 102 72.4 102 53C102 37.54 89.46 25 74 25Z"
+      fill="url(#td-pin)"
+    />
+    <!-- Crisp Kaki Persimmon Heart inside pin head -->
+    <path
+      d="M74 65.5C74 65.5 60.5 57.3 60.5 48.8C60.5 44.3 64 41 68.1 41C70.7 41 72.9 42.3 74 44.3C75.1 42.3 77.3 41 79.9 41C84 41 87.5 44.3 87.5 48.8C87.5 57.3 74 65.5 74 65.5Z"
+      fill="url(#td-heart)"
+    />
+  </g>
+
+  <!-- Minimalist Paper Plane banking toward destination -->
+  <g transform="translate(22 30) rotate(-14)">
+    <path d="M2 12L25 3L17 22L12.5 14.5L2 12Z" fill="url(#td-plane)" />
+    <path d="M25 3L12.5 14.5L15 20.5L17 22L25 3Z" fill="#C4ADE6" />
+  </g>
+
+  <!-- Crisp 4-point Yamabuki gold AI sparkle -->
+  <path
+    d="M104 22L106 27.4L111.4 29.4L106 31.4L104 36.8L102 31.4L96.6 29.4L102 27.4L104 22Z"
+    fill="#F7C957"
+  />
+</svg>

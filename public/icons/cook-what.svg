@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="16" y1="8" x2="112" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DF5426" />
+      <stop offset="100%" stop-color="#B83612" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)" />
+
+  <!-- Rising steam wisps -->
+  <path
+    d="M46 42c0-5 4.5-6.5 4.5-11.5S46 24 46 24"
+    stroke="#FDECE4"
+    stroke-width="5.5"
+    stroke-linecap="round"
+  />
+  <path
+    d="M64 38c0-5.5 4.5-7 4.5-12.5S64 19 64 19"
+    stroke="#FDECE4"
+    stroke-width="5.5"
+    stroke-linecap="round"
+  />
+
+  <!-- Warm golden rice dome -->
+  <path
+    d="M32 62c4-14 16-22 32-22s28 8 32 22H32Z"
+    fill="#F7C95B"
+  />
+
+  <!-- Angled chopsticks resting across the bowl -->
+  <path
+    d="M72 56L107 34"
+    stroke="#FCFBF8"
+    stroke-width="5.5"
+    stroke-linecap="round"
+  />
+  <path
+    d="M78 62L111 45"
+    stroke="#FCFBF8"
+    stroke-width="5.5"
+    stroke-linecap="round"
+  />
+
+  <!-- Japanese Donburi ceramic bowl -->
+  <path
+    d="M22 61h84c0 22-14.5 38-42 38S22 83 22 61Z"
+    fill="#FCFBF8"
+  />
+  <!-- Subtle red band accent on bowl -->
+  <path
+    d="M27.5 70h73"
+    stroke="#D44A20"
+    stroke-width="4"
+    stroke-linecap="round"
+    opacity="0.32"
+  />
+  <!-- Bowl foot (高台) -->
+  <rect x="47" y="97" width="34" height="10" rx="4" fill="#FCFBF8" />
+</svg>
